@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply font-hand text-crayon-dark min-h-screen text-lg;
+    background: linear-gradient(135deg, #fff7ed, #fef3c7);
+    background-attachment: fixed;
+  }
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 px-6 py-2 rounded-2xl border-2 border-crayon-border font-bold transition-all duration-300;
+    border-radius: 255px 15px 225px 15px/15px 225px 15px 255px;
+  }
+  
+  .btn-primary {
+    @apply bg-crayon-blue hover:-translate-y-1 hover:scale-105 active:scale-95 shadow-sm hover:shadow-paper;
+  }
+
+  .btn-secondary {
+    @apply bg-crayon-lavender hover:-translate-y-1 hover:scale-105 active:scale-95 shadow-sm hover:shadow-paper;
+  }
+
+  .btn-outline {
+    @apply bg-transparent hover:bg-crayon-yellow hover:-translate-y-1 hover:scale-105 active:scale-95 shadow-sm hover:shadow-paper;
+  }
+
+  .paper-card {
+    @apply bg-white border-2 border-crayon-border shadow-paper transition-all duration-300;
+    border-radius: 255px 15px 225px 15px/15px 225px 15px 255px;
+  }
+  
+  .paper-card:hover {
+    @apply shadow-paper-hover -translate-y-1 scale-[1.02];
+  }
+
+  .input-crayon {
+    @apply w-full px-4 py-2 border-2 border-crayon-border bg-white text-crayon-dark outline-none transition-all duration-300;
+    border-radius: 255px 15px 225px 15px/15px 225px 15px 255px;
+  }
+
+  .input-crayon:focus {
+    @apply bg-[#FFFBF0] border-crayon-lavender shadow-[0_0_0_3px_#BDB2FF66];
+  }
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #FFFDF7;
+}
+::-webkit-scrollbar-thumb {
+  background: #FFD6A5;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #FFADAD;
+}
